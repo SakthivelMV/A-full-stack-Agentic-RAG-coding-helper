@@ -1,0 +1,9 @@
+# backend/requirements.txt
+fastapi
+uvicorn[standard]
+faiss-cpu
+numpy
+httpx
+pydantic
+slowapi
+sentence-transformers

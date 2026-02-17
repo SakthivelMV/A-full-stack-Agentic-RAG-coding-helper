@@ -1,0 +1,1 @@
+[{"content": "/** JavaScript Manual: Fetch Utilities */\n\nexport function addAuth(headers, token){\n  return { ...headers, Authorization: `Bearer ${token}` };\n}\n\n", "source_path": "data\\manuals\\javascript\\fetch_utils.js", "title": "JavaScript Manual: Fetch Utilities", "language": "javascript"}]

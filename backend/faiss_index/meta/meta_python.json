@@ -1,0 +1,1 @@
+[{"content": "\"\"\"Python Manual: HTTP Utilities\"\"\"\n\ndef make_headers(token: str) -> dict:\n    return {\"Authorization\": f\"Bearer {token}\", \"Content-Type\": \"application/json\"}\n\n", "source_path": "data\\manuals\\python\\http_utils.py", "title": "Python Manual: HTTP Utilities", "language": "python"}]
